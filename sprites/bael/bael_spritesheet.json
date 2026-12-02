@@ -1,0 +1,101 @@
+{
+ "demonio": "Bael",
+ "quadro": [
+  120,
+  80
+ ],
+ "animacoes": {
+  "andar": [
+   "andar_0",
+   "andar_1",
+   "andar_2",
+   "andar_3"
+  ],
+  "parado": [
+   "parado"
+  ],
+  "ataque": [
+   "ataque"
+  ],
+  "dano": [
+   "dano"
+  ],
+  "invisivel": [
+   "invisivel_1",
+   "invisivel_2",
+   "invisivel_3"
+  ]
+ },
+ "quadros": [
+  {
+   "nome": "andar_0",
+   "x": 0,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "andar_1",
+   "x": 120,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "andar_2",
+   "x": 240,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "andar_3",
+   "x": 360,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "parado",
+   "x": 480,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "ataque",
+   "x": 600,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "dano",
+   "x": 720,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "invisivel_1",
+   "x": 840,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "invisivel_2",
+   "x": 960,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  },
+  {
+   "nome": "invisivel_3",
+   "x": 1080,
+   "y": 0,
+   "w": 120,
+   "h": 80
+  }
+ ]
+}
