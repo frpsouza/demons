@@ -1,0 +1,6 @@
+# PDF do livro (copyright de terceiros)
+*.pdf
+# Imagens extraídas do livro (copyright de terceiros)
+imagens/
+# Dados com o texto original em inglês
+demonios.json
