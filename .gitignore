@@ -4,3 +4,6 @@
 imagens/
 # Dados com o texto original em inglês
 demonios.json
+
+# cache do Python
+__pycache__/
